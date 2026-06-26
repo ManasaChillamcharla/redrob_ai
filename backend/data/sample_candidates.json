@@ -1,0 +1,280 @@
+[
+  {
+    "candidate_id": "cand_001",
+    "name": "Arjun Sharma",
+    "email": "arjun@example.com",
+    "location": "Bangalore, India",
+    "headline": "Senior ML Engineer | LLMs | RAG | Vector Search",
+    "summary": "7 years building production ML systems. Expert in RAG pipelines, embedding models, FAISS, and LLM fine-tuning. Built semantic search at scale serving 10M+ queries/day.",
+    "years_of_experience": 7.0,
+    "current_title": "Senior ML Engineer",
+    "current_company": "TechScaleAI",
+    "skills": ["Python", "PyTorch", "FastAPI", "FAISS", "RAG", "LangChain", "AWS", "Docker", "Kubernetes", "Transformers", "HuggingFace", "MLflow"],
+    "career_history": [
+      {
+        "title": "Senior ML Engineer",
+        "company": "TechScaleAI",
+        "start_date": "2022-01",
+        "end_date": "",
+        "is_current": true,
+        "description": "Built production RAG systems using FAISS and sentence-transformers. Deployed LLM inference endpoints on AWS SageMaker. Reduced retrieval latency by 60% via ONNX optimization."
+      },
+      {
+        "title": "ML Engineer",
+        "company": "SearchCorp",
+        "start_date": "2019-06",
+        "end_date": "2021-12",
+        "is_current": false,
+        "description": "Developed semantic search pipelines with BERT embeddings and Elasticsearch. Built and maintained PyTorch training infrastructure."
+      },
+      {
+        "title": "Junior Data Scientist",
+        "company": "DataInc",
+        "start_date": "2017-07",
+        "end_date": "2019-05",
+        "is_current": false,
+        "description": "NLP feature engineering, XGBoost models, and scikit-learn pipelines for classification tasks."
+      }
+    ],
+    "education": [
+      {"degree": "MTech", "field": "Computer Science and AI", "institution": "IIT Bombay", "graduation_year": 2017}
+    ],
+    "certifications": [
+      {"name": "AWS Certified Machine Learning Specialty", "issuer": "Amazon Web Services", "year": 2022},
+      {"name": "Deep Learning Specialization", "issuer": "DeepLearning.AI", "year": 2020}
+    ],
+    "languages": ["English", "Hindi"],
+    "redrob_signals": {
+      "profile_completeness": 0.95,
+      "recent_activity_days": 3,
+      "github_activity_score": 0.88,
+      "recruiter_response_rate": 0.92,
+      "interview_completion_rate": 0.85,
+      "offer_acceptance_rate": 0.75,
+      "endorsements_count": 42,
+      "saved_by_recruiters": 12,
+      "search_appearances": 340,
+      "open_to_work": true,
+      "verified_profile": true,
+      "notice_period_days": 30,
+      "avg_response_time_hours": 4.0,
+      "connections_count": 1200,
+      "skill_assessment_score": 0.91
+    }
+  },
+  {
+    "candidate_id": "cand_002",
+    "name": "Priya Patel",
+    "email": "priya@example.com",
+    "location": "Hyderabad, India",
+    "headline": "Backend Engineer | FastAPI | Python | Distributed Systems",
+    "summary": "5 years of backend engineering with strong Python and FastAPI expertise. Built RAG-powered chatbots and REST APIs serving millions of users.",
+    "years_of_experience": 5.0,
+    "current_title": "Backend Engineer II",
+    "current_company": "CloudBase",
+    "skills": ["Python", "FastAPI", "PostgreSQL", "Redis", "Docker", "Kubernetes", "AWS", "Celery", "SQLAlchemy", "RAG", "LangChain"],
+    "career_history": [
+      {
+        "title": "Backend Engineer II",
+        "company": "CloudBase",
+        "start_date": "2021-03",
+        "end_date": "",
+        "is_current": true,
+        "description": "Built FastAPI microservices integrated with RAG pipelines using LangChain and OpenAI. Async job queues with Celery and Redis. Deployed on AWS EKS."
+      },
+      {
+        "title": "Software Engineer",
+        "company": "StartupHub",
+        "start_date": "2019-06",
+        "end_date": "2021-02",
+        "is_current": false,
+        "description": "Python backend development, REST APIs, PostgreSQL schema design, and CI/CD pipelines."
+      }
+    ],
+    "education": [
+      {"degree": "BTech", "field": "Computer Science", "institution": "BITS Pilani", "graduation_year": 2019}
+    ],
+    "certifications": [
+      {"name": "AWS Solutions Architect Associate", "issuer": "Amazon Web Services", "year": 2021}
+    ],
+    "languages": ["English", "Hindi", "Telugu"],
+    "redrob_signals": {
+      "profile_completeness": 0.88,
+      "recent_activity_days": 7,
+      "github_activity_score": 0.72,
+      "recruiter_response_rate": 0.85,
+      "interview_completion_rate": 0.90,
+      "offer_acceptance_rate": 0.80,
+      "endorsements_count": 28,
+      "saved_by_recruiters": 7,
+      "search_appearances": 210,
+      "open_to_work": true,
+      "verified_profile": true,
+      "notice_period_days": 45,
+      "avg_response_time_hours": 6.0,
+      "connections_count": 800,
+      "skill_assessment_score": 0.83
+    }
+  },
+  {
+    "candidate_id": "cand_003",
+    "name": "Rohan Verma",
+    "email": "rohan@example.com",
+    "location": "Mumbai, India",
+    "headline": "Data Scientist | NLP | Transformers | Python",
+    "summary": "4 years in NLP and text analytics. Worked on BERT fine-tuning, text classification, and information extraction.",
+    "years_of_experience": 4.0,
+    "current_title": "Data Scientist",
+    "current_company": "Analytics Corp",
+    "skills": ["Python", "NLP", "BERT", "Transformers", "scikit-learn", "TensorFlow", "Pandas", "SQL"],
+    "career_history": [
+      {
+        "title": "Data Scientist",
+        "company": "Analytics Corp",
+        "start_date": "2021-07",
+        "end_date": "",
+        "is_current": true,
+        "description": "Fine-tuned BERT models for sentiment analysis and NER. Explored vector search with Pinecone for a recommendation prototype."
+      },
+      {
+        "title": "Junior Data Scientist",
+        "company": "InsightLabs",
+        "start_date": "2020-01",
+        "end_date": "2021-06",
+        "is_current": false,
+        "description": "EDA, feature engineering, and ML models with scikit-learn for customer churn prediction."
+      }
+    ],
+    "education": [
+      {"degree": "MSc", "field": "Data Science", "institution": "University of Delhi", "graduation_year": 2020}
+    ],
+    "certifications": [
+      {"name": "TensorFlow Developer Certificate", "issuer": "Google", "year": 2021}
+    ],
+    "languages": ["English", "Hindi"],
+    "redrob_signals": {
+      "profile_completeness": 0.75,
+      "recent_activity_days": 20,
+      "github_activity_score": 0.55,
+      "recruiter_response_rate": 0.70,
+      "interview_completion_rate": 0.75,
+      "offer_acceptance_rate": 0.65,
+      "endorsements_count": 15,
+      "saved_by_recruiters": 4,
+      "search_appearances": 120,
+      "open_to_work": true,
+      "verified_profile": false,
+      "notice_period_days": 60,
+      "avg_response_time_hours": 12.0,
+      "connections_count": 450,
+      "skill_assessment_score": 0.70
+    }
+  },
+  {
+    "candidate_id": "cand_004",
+    "name": "Sneha Iyer",
+    "email": "sneha@example.com",
+    "location": "Chennai, India",
+    "headline": "Principal ML Architect | Vector Databases | LLMOps | Startup Advisor",
+    "summary": "10+ years building AI products from 0 to 1. Led ML teams at 3 startups. Deep expertise in LLM application development, RAG architectures, vector stores (Pinecone, Weaviate, FAISS), and MLOps.",
+    "years_of_experience": 10.0,
+    "current_title": "Principal ML Architect",
+    "current_company": "AIStartup",
+    "skills": ["Python", "PyTorch", "LLM", "RAG", "FAISS", "Pinecone", "Weaviate", "FastAPI", "AWS", "Kubernetes", "MLflow", "LangChain", "OpenAI", "Embeddings"],
+    "career_history": [
+      {
+        "title": "Principal ML Architect",
+        "company": "AIStartup",
+        "start_date": "2022-06",
+        "end_date": "",
+        "is_current": true,
+        "description": "Designed end-to-end RAG architecture for enterprise knowledge base. Integrated GPT-4, Pinecone, and LangChain. Reduced hallucination rates by 40% via iterative retrieval strategies."
+      },
+      {
+        "title": "Head of AI",
+        "company": "ScaleML",
+        "start_date": "2019-01",
+        "end_date": "2022-05",
+        "is_current": false,
+        "description": "Led team of 8 ML engineers. Built production embedding pipelines processing 50M documents. Deployed models on AWS SageMaker with auto-scaling."
+      },
+      {
+        "title": "Senior ML Engineer",
+        "company": "SearchTech",
+        "start_date": "2016-03",
+        "end_date": "2018-12",
+        "is_current": false,
+        "description": "Built semantic search with word2vec and LSTM-based rerankers. First production ML deployment at the company."
+      }
+    ],
+    "education": [
+      {"degree": "PhD", "field": "Machine Learning", "institution": "IISc Bangalore", "graduation_year": 2016}
+    ],
+    "certifications": [
+      {"name": "Google Professional ML Engineer", "issuer": "Google Cloud", "year": 2022},
+      {"name": "AWS ML Specialty", "issuer": "Amazon Web Services", "year": 2020}
+    ],
+    "languages": ["English", "Tamil", "Hindi"],
+    "redrob_signals": {
+      "profile_completeness": 1.0,
+      "recent_activity_days": 2,
+      "github_activity_score": 0.95,
+      "recruiter_response_rate": 0.95,
+      "interview_completion_rate": 0.95,
+      "offer_acceptance_rate": 0.85,
+      "endorsements_count": 89,
+      "saved_by_recruiters": 25,
+      "search_appearances": 890,
+      "open_to_work": true,
+      "verified_profile": true,
+      "notice_period_days": 15,
+      "avg_response_time_hours": 2.0,
+      "connections_count": 3500,
+      "skill_assessment_score": 0.97
+    }
+  },
+  {
+    "candidate_id": "cand_005",
+    "name": "Vikram Nair",
+    "email": "vikram@example.com",
+    "location": "Pune, India",
+    "headline": "Software Engineer | Java | Spring Boot",
+    "summary": "3 years of Java backend development. Built REST APIs and microservices. Limited ML experience.",
+    "years_of_experience": 3.0,
+    "current_title": "Software Engineer",
+    "current_company": "Enterprise Solutions Ltd",
+    "skills": ["Java", "Spring Boot", "MySQL", "REST APIs", "Git", "Jenkins"],
+    "career_history": [
+      {
+        "title": "Software Engineer",
+        "company": "Enterprise Solutions Ltd",
+        "start_date": "2021-08",
+        "end_date": "",
+        "is_current": true,
+        "description": "Java microservices development, REST API design, MySQL database management, CI/CD with Jenkins."
+      }
+    ],
+    "education": [
+      {"degree": "BTech", "field": "Information Technology", "institution": "VIT University", "graduation_year": 2021}
+    ],
+    "certifications": [],
+    "languages": ["English", "Hindi", "Malayalam"],
+    "redrob_signals": {
+      "profile_completeness": 0.60,
+      "recent_activity_days": 45,
+      "github_activity_score": 0.30,
+      "recruiter_response_rate": 0.55,
+      "interview_completion_rate": 0.60,
+      "offer_acceptance_rate": 0.50,
+      "endorsements_count": 5,
+      "saved_by_recruiters": 1,
+      "search_appearances": 40,
+      "open_to_work": false,
+      "verified_profile": false,
+      "notice_period_days": 90,
+      "avg_response_time_hours": 36.0,
+      "connections_count": 200,
+      "skill_assessment_score": 0.45
+    }
+  }
+]
